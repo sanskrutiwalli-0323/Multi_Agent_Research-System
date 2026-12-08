@@ -225,5 +225,6 @@ GitHub: [@sanskrutiwalli-0323](https://github.com/sanskrutiwalli-0323)
 **ResearchMind** · Powered by a LangChain multi-agent pipeline · Built
 with Streamlit
 :::
-#   M u l t i _ A g e n t _ R e s e a r c h - S y s t e m  
+#   M u l t i _ A g e n t _ R e s e a r c h - S y s t e m 
+ 
  
