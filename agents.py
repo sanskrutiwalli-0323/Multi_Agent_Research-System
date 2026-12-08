@@ -77,7 +77,7 @@ Be detailed, factual and professional."""),
 
 writer_chain = writer_prompt | llm | StrOutputParser()
 
-#critic chain -> agar research mein kuch bhi galat hai tu woko score do and then kay key finding hai aur how to improve 
+#critic chain -> agar research mein kuch bhi galat hai tu usko score do , key finding hai , how to improve 
 
 critic_prompt = ChatPromptTemplate.from_messages([
      ("system", "You are a sharp and constructive research critic. Be honest and specific."),

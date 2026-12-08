@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+env/
+.venv/
+myenv/
+Multi-Agent_AI_Research_System/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
