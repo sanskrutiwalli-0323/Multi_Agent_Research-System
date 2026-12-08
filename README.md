@@ -1,4 +1,3 @@
-::: {align="center"}
 # 🔬 ResearchMind
 
 ### Multi-Agent AI Research System
@@ -9,12 +8,6 @@ collaborating AI agents.**
 A LangChain-based research pipeline that searches the web, extracts
 source content, writes a research report, and evaluates its quality
 through a dedicated critic chain.
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![LangChain](https://img.shields.io/badge/Framework-LangChain-1C3C3C)
-![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B)
-![AI](https://img.shields.io/badge/System-Multi--Agent-orange)
-:::
 
 ------------------------------------------------------------------------
 
